@@ -8,9 +8,7 @@ précision, et mesurer la confiance de chaque prédiction (MC Dropout). Le proje
 |---|---|
 | **Notebook Kaggle** | entraînement → évaluation → pruning → ré-affinage → quantification → incertitude → statistiques et figures |
 | **Polycopié LaTeX** | cours complet (théorèmes, preuves) sur MedNeXt-v2 et tout le protocole |
-| **Application web** | Gradio + visionneuse 3D NiiVue, déployable sur Hugging Face Spaces |
 
-> ⚠️ Projet de recherche. Ni le modèle ni l'application ne sont des dispositifs médicaux.
 
 ---
 
